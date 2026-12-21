@@ -1,0 +1,109 @@
+{
+  "slug": "ppc-zprava-52-2026",
+  "title": "PPC zpráva 52/2026: AI Max před koncem DSA a Meta po Black Friday",
+  "seo_title": "PPC zpráva 52/2026: AI Max, konec DSA a Meta po svátcích",
+  "description": "PPC zpráva 52/2026: AI Max dostal nové funkce a DSA končí, dynamické popisky v nadpisech, data Meta z Cyber 5 a co dělat s kampaněmi přes svátky.",
+  "perex": "Google připravuje inzerenty na konec dynamických reklam ve vyhledávání, dynamické popisky se mohou objevit místo nadpisů a Meta zveřejnila data z Black Friday týdne. Co z toho plyne pro výsledky vašich kampaní v lednu.",
+  "date": "2026-12-21T06:45:13+01:00",
+  "updated": "2026-12-21T06:45:13+01:00",
+  "week": "52/2026",
+  "period": "14.–20. prosince 2026",
+  "tags": [
+    "google-ads",
+    "ai",
+    "meta",
+    "sklik",
+    "tipy"
+  ],
+  "keywords": [
+    "PPC zpráva",
+    "PPC novinky",
+    "AI Max",
+    "Dynamic Search Ads",
+    "Meta Ads",
+    "výsledky PPC kampaní",
+    "PPC agentura"
+  ],
+  "status": "published",
+  "body": "<div class=\"bsum\"><h2 id=\"shrnuti\">Shrnutí týdne v 30 sekundách</h2><ul>\n<li><strong>AI Max:</strong> Google přidal filtry kampaní, odkazy na skutečné vstupní stránky v reportech a upozornění na sledovací parametry. Do konce dynamických reklam ve vyhledávání (DSA) zbývá pár týdnů.</li>\n<li><strong>Reklamy ve vyhledávání:</strong> dynamická rozšíření o popisky se mohou zobrazit místo vašeho nadpisu. Kdo chce mít nadpisy pod kontrolou, musí jednat.</li>\n<li><strong>AI Mode:</strong> reklamy v AI odpovědích se rozšířily do Brazílie a Mexika. Česko ani zbytek EU zatím na seznamu není.</li>\n<li><strong>Zdravotnictví:</strong> Google v lednu 2027 upřesní pravidla pro volně prodejné léky a certifikace.</li>\n<li><strong>Meta:</strong> data z Black Friday týdne ukazují dražší zobrazení, ale levnější nákupy. Nové modely Muse budou generovat obrázky a videa do reklam.</li>\n<li><strong>Sklik a Seznam:</strong> bez nové funkce v Skliku, ale s užitečnou připomínkou, kdy musíte označit AI upravené fotky.</li>\n</ul></div>\n<p>Poslední <strong>PPC zpráva</strong> roku 2026 přichází v týdnu, kdy většina e-shopů řeší poslední doručení před Vánoci a firmy plánují rozpočty na leden. Novinek z reklamních systémů bylo méně než obvykle, ale několik z nich přímo ovlivní, jak budou vaše kampaně vypadat a měřit v prvních týdnech nového roku. Opět je čtu očima PPC specialisty: co to udělá s výsledky a co je potřeba nastavit. Pokud jste nečetli minulý týden, shrnutí najdete v <a href=\"/blog/ppc-zprava-51-2026/\">PPC zprávě 51/2026</a>.</p>\n\n<h2 id=\"ai-max\">AI Max: čtyři praktická vylepšení a blížící se konec DSA</h2>\n<p>Google Ads od 15. prosince postupně zavádí čtyři úpravy kampaní s AI Max, které oznámila Ginny Marvin, styčná osoba Google pro inzerenty. V seznamu kampaní půjde nově filtrovat ty, které používají AI Max nebo přizpůsobení textu. Pokud máte zapnuté rozšíření konečné URL nebo zdroje stránek, rozhraní vás upozorní, abyste sledovací parametry zadávali do přípony konečné URL místo do šablony sledování. Odkazy v přehledu vyhledávacích dotazů a v přehledu podkladů nově otevírají skutečnou vstupní stránku, na kterou Google návštěvníka poslal. A textové pokyny (guidelines) se mají projevit rychleji. Filtr na rozšíření konečné URL je podle Google „brzy“, bez data.</p>\n<p>Souvisí s tím důležitý termín: podle Google se od ledna 2027 už nepůjdou vytvářet nové kampaně s dynamickými reklamami ve vyhledávání a od února 2027 začne jejich automatický převod na AI Max.</p>\n<p class=\"bimpact\"><strong>Co to znamená pro vás:</strong> pokud máte v účtu DSA kampaně, nečekejte na automatický převod. V lednu si udělejte řízený přechod nebo experiment, nastavte vyloučení URL a značek a zkontrolujte, že UTM a další parametry jsou v příponě konečné URL. Jinak se vám po přechodu může rozbít měření v Google Analytics a výsledky PPC kampaní budou v reportech vypadat hůř, než ve skutečnosti jsou.</p>\n\n<h2 id=\"dynamicke-popisky\">Dynamické popisky se mohou objevit místo nadpisu</h2>\n<p>Google upravil nápovědu k dynamickým rozšířením o popisky (callouts), tedy krátkým textům, které si systém sám bere z vašeho webu. Nově v ní stojí, že se mohou zobrazit na pozici nadpisu 1, 2 nebo 3 responzivní reklamy, pokud AI předpokládá lepší výkon. Najednou se tak může zobrazit vždy jen jeden takto „povýšený“ podklad a Google to nezaručuje v každém zobrazení. Změnu jako první zaznamenali specialisté 15. prosince.</p>\n<p>Možnosti kontroly jsou tři: připnout vlastní nadpisy na všechny tři pozice, pozastavit nebo odebrat konkrétní dynamické popisky, nebo dynamické popisky úplně vypnout. Google u posledních dvou cest upozorňuje, že mohou snížit výkon.</p>\n<p class=\"bimpact\"><strong>Co to znamená pro vás:</strong> zkontrolujte v přehledu podkladů, jaké dynamické popisky se u vašich reklam zobrazují. Na webech bývají texty typu „Doprava zdarma do 24. 12.“ nebo staré akce, které po Vánocích v nadpisu reklamy působí špatně. U regulovaných oborů (finance, zdravotnictví, právo) je bezpečnější dynamické popisky vypnout nebo pečlivě promazat.</p>\n\n<h2 id=\"ai-mode\">Reklamy v AI odpovědích: Brazílie a Mexiko ano, Evropa zatím ne</h2>\n<p>Viceprezident Google pro globální reklamu Dan Taylor oznámil 16. prosince, že reklamy se nově zobrazují v AI Mode a AI přehledech v Brazílii a Mexiku. Rozšiřují tak seznam, kam Google v říjnu přidal mimo jiné Kanadu, Austrálii, Indii nebo Singapur. Z Evropy byla dříve zmíněna jen Velká Británie s plánem na konec roku, který zatím nikdo nepotvrdil. Do sponzorovaného karuselu v AI Mode navíc Google podle zahraničních specialistů začal přidávat štítky s lokalitou obchodníka, zatím pozorované v USA.</p>\n<p class=\"bimpact\"><strong>Co to znamená pro vás:</strong> pro české inzerenty se zatím nic nemění, ale směr je jasný. Kampaně, které v roce 2027 vstoupí do AI odpovědí, budou stát na kvalitním produktovém feedu, aktuálních informacích o prodejnách a široce nastaveném cílení (AI Max, Performance Max). Leden je dobrá doba na úklid feedu v Merchant Center.</p>\n\n<h2 id=\"zdravotnictvi\">Lékárny a zdravotnictví: pravidla Google Ads se v lednu upřesní</h2>\n<p>Google 14. prosince rozeslal upozornění, že v lednu 2027 zveřejní úpravy zásad Zdravotnictví a léky. Stránka o službách s léky na předpis bude výslovně uvádět, že se netýká prodeje volně prodejných léků. Stránky o farmaceutických výrobcích a omezených výrazech pro léky upřesní, jaký obsah vyžaduje certifikaci. Přesný den Google neuvedl a podle dostupných informací nejde o zpřísnění, spíš o vyjasnění.</p>\n<p class=\"bimpact\"><strong>Co to znamená pro vás:</strong> pokud spravujete kampaně pro lékárnu, e-shop s doplňky stravy nebo zdravotnickými potřebami, sledujte v lednu stav schválení reklam a produktů v Merchant Center. Po změně textu zásad bývá pár dní zvýšené množství zamítnutí – připravte si odvolání a zkontrolujte, zda vaše reklamy nepotřebují certifikaci.</p>\n\n<h2 id=\"meta\">Meta Ads: data z Cyber 5 a nové AI modely pro kreativu</h2>\n<p>Meta 16. prosince zveřejnila vlastní vyhodnocení pětidenního období od Díkůvzdání po Cyber Monday. U reklam optimalizovaných na nákup byl podle ní medián ceny za nákup o 13 % nižší než v říjnu, přestože cena za tisíc zobrazení (CPM) vzrostla o 36 %. Čísla jsou globální a relativní a je třeba je brát s rezervou: od 12. listopadu Meta Pixel ve výchozím stavu započítává část konverzí přímo v zařízení, takže reportovaných nákupů může přibýt i bez reálného nárůstu prodejů. Pro období po Vánocích Meta doporučuje nehodnotit kampaně podle CPM, ale podle ceny za nákup a ROAS, a při prošlém termínu doručení měnit nejdřív nabídku (osobní odběr, zboží skladem, poukazy), teprve potom rozpočet.</p>\n<p>Ve stejný den Meta představila modely Muse Video 2 (klipy do 30 sekund se zvukem) a Muse Image 2. Mají pohánět generování obrázků v Advantage+ creative a videí v Ads Creative Studio, Meta ale neuvedla termín ani země. Specialisté navíc hlásí menší novinky v Ads Manageru, například štítky pro kampaně a sady reklam nebo hromadné vytvoření více reklam najednou; zatím nejsou ve všech účtech. Meta také oznámila, že zájmy z konverzací s asistentem Muse bude moci využívat k personalizaci reklam nejdříve od 31. března 2027 – zda se to týká i EU, zatím není jasné.</p>\n<p class=\"bimpact\"><strong>Co to znamená pro vás:</strong> nesrovnávejte prosincové výsledky Meta kampaní s loňskem bez ohledu na změnu v počítání konverzí – porovnejte reportované nákupy s objednávkami v e-shopu. AI generované kreativy testujte, ale každou před spuštěním zkontrolujte očima: odpovědnost za obsah reklamy nesete vy.</p>\n\n<h2 id=\"sklik\">Sklik a Seznam: žádná nová funkce, ale dvě užitečné informace</h2>\n<p>V Skliku se tento týden žádná nová funkce neobjevila. Seznam ale 9. prosince představil (a 15. prosince aktualizoval) novou nabídku 275 připravených publik ve třech vrstvách: nákupní záměry, životní události a dlouhodobé profily. Zatím jsou dostupné v RTB a přímém prodeji; v Skliku nákupní záměry podle Seznamu zatím nejsou, na jejich zpřístupnění se pracuje.</p>\n<p>Druhá věc je obecnější. Seznam 17. prosince na blogu připomněl, že podle článku 50 evropského nařízení o umělé inteligenci (AI Act) je od srpna 2026 potřeba označovat fotky vytvořené nebo podstatně upravené AI, pokud mohou působit jako věrný obraz skutečnosti. Článek se týká hlavně inzerce na Sreality.cz, princip ale platí i pro reklamní kreativy.</p>\n<p class=\"bimpact\"><strong>Co to znamená pro vás:</strong> pokud do bannerů v Skliku, na Metě nebo v Google Ads používáte AI vygenerované či výrazně upravené fotky produktů, prostor nebo lidí, zvažte jejich označení a poraďte se s právníkem. Běžné úpravy jasu, barev nebo ořezu se podle Seznamu neoznačují. A u Skliku si do plánu na leden dejte kontrolu, že máte na webu Seznam Event Measurement.</p>\n\n<div class=\"btip\"><strong>Tip z praxe na tento týden:</strong> mezi Vánoci a Novým rokem se v účtech mění konverzní poměr den ode dne a automatické strategie nabídek na to reagují pozdě. Pokud jste v prosinci dočasně zvyšovali cílovou návratnost (tROAS) nebo rozpočty, zapište si do kalendáře na 2. ledna jejich vrácení. Na lednový audit pak vezměte tři věci: převod DSA na AI Max, kontrolu dynamických popisků a porovnání konverzí v reklamních systémech s reálnými objednávkami. Pokud na to nemáte čas, pomůže <a href=\"/ppc-kampane/\">správa PPC kampaní</a> od specialisty, který tyhle změny sleduje každý týden.</div>",
+  "faq": [
+    {
+      "q": "Kdy končí dynamické reklamy ve vyhledávání (DSA) v Google Ads?",
+      "a": "Podle Google půjde nové DSA kampaně vytvářet jen do ledna 2027 a od února 2027 začne automatický převod stávajících kampaní na AI Max. Je lepší přejít dřív a řízeně, s nastavenými vyloučeními URL a správným sledováním."
+    },
+    {
+      "q": "Jak zabránit tomu, aby Google zobrazoval dynamické popisky místo nadpisu reklamy?",
+      "a": "Podle nápovědy Google můžete připnout vlastní nadpisy na pozice 1 až 3, pozastavit nebo odebrat konkrétní dynamické popisky, případně dynamické popisky úplně vypnout. Google upozorňuje, že to může ovlivnit výkon reklam."
+    },
+    {
+      "q": "Musím v reklamě označit fotku vytvořenou umělou inteligencí?",
+      "a": "Podle článku 50 AI Act, který platí od srpna 2026, je potřeba označit obrázky vytvořené nebo podstatně upravené AI, které mohou působit jako věrný obraz skutečnosti. Běžné úpravy jasu, barev nebo ořezu se neoznačují. U konkrétních případů se poraďte s právníkem."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Search Engine Roundtable: Google Ads Rolls Out Four AI Max Updates This Week",
+      "url": "https://seroundtable.com/google-ads-rolls-out-four-ai-max-updates-42773.html"
+    },
+    {
+      "title": "Search Engine Journal: Google Ads Adds AI Max Filters & A Final URL Suffix Banner",
+      "url": "https://www.searchenginejournal.com/google-ads-adds-ai-max-filters-a-final-url-suffix-banner/601690/"
+    },
+    {
+      "title": "Google: We’re upgrading Dynamic Search Ads to AI Max",
+      "url": "https://blog.google/products/ads-commerce/dsa-upgrade-to-ai-max-2026/"
+    },
+    {
+      "title": "Search Engine Roundtable: Google Ads Extends DSA To AI Max Timeline",
+      "url": "https://www.seroundtable.com/google-ads-dsa-ai-max-extended-41497.html"
+    },
+    {
+      "title": "Google Ads Help: About dynamic callouts",
+      "url": "https://support.google.com/google-ads/answer/6292940?hl=en"
+    },
+    {
+      "title": "PPC Times: Google Ads dynamic callouts can serve as headlines",
+      "url": "https://ppctimes.com/news/google-ads-dynamic-callouts-headlines"
+    },
+    {
+      "title": "Search Engine Roundtable: Google Brings Ads To AI Mode & AI Overviews In Brazil & Mexico",
+      "url": "https://www.seroundtable.com/google-ads-ai-mode-overviews-brazil-mexico-42781.html"
+    },
+    {
+      "title": "PPC News Feed: Google AI Mode Adds Merchant Location Labels",
+      "url": "https://ppcnewsfeed.com/ppc-news/2026-12/google-ai-mode-adds-merchant-location-labels/"
+    },
+    {
+      "title": "Search Engine Roundtable: Google Ads To Update Healthcare & Medical Advertising Policies For 2027",
+      "url": "https://www.seroundtable.com/google-ads-updates-healthcare-policy-42760.html"
+    },
+    {
+      "title": "PPC Land: Meta says Cyber 5 purchases cost advertisers 13% less than in October",
+      "url": "https://ppc.land/meta-says-cyber-5-purchases-cost-advertisers-13-less-than-in-october/"
+    },
+    {
+      "title": "Meta: Introducing Muse Image 2 and Muse Video 2",
+      "url": "https://about.fb.com/news/2026/12/introducing-muse-image-2-muse-video-2-new-ai-features/"
+    },
+    {
+      "title": "PPC Land: Meta’s new video model heads for ad tools",
+      "url": "https://ppc.land/thirty-seconds-sound-included-metas-new-video-model-heads-for-ad-tools/"
+    },
+    {
+      "title": "The Keyword: Meta’s Muse will share chat interests with Facebook ads",
+      "url": "https://www.thekeyword.co/news/meta-muse-interests-ads"
+    },
+    {
+      "title": "Shareable TL;DR: December 17 – latest social media news (Meta Ads)",
+      "url": "https://shareabletldr.substack.com/p/december-17-the-latest-social-media"
+    },
+    {
+      "title": "Blog Seznam.cz: Správné publikum pro každou kampaň",
+      "url": "https://blog.seznam.cz/2026/12/spravne-publikum-pro-kazdou-kampan-objevte-nove-moznosti-cileni-od-seznamu/"
+    },
+    {
+      "title": "Blog Seznam.cz: AI fotky v inzerátech – co musíte označit a proč",
+      "url": "https://blog.seznam.cz/2026/12/ai-fotky-v-inzeratech-co-musite-oznacit-a-proc/"
+    }
+  ]
+}
