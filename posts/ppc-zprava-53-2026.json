@@ -1,0 +1,106 @@
+{
+  "slug": "ppc-zprava-53-2026",
+  "title": "PPC zpráva 53/2026: reklamy v AI odpovědích a obrázky v Merchant Center",
+  "seo_title": "PPC zpráva 53/2026: reklamy v AI a Merchant Center",
+  "description": "PPC zpráva 53/2026: Google testuje reklamy v AI odpovědích, Merchant Center od 31. 1. zamítne malé obrázky, limity kanálů v PMax a kvalita leadů.",
+  "perex": "Google podle WSJ zkouší nové reklamy uvnitř AI odpovědí, Merchant Center chystá zamítání malých produktových obrázků a Google vysvětlil, proč limity kanálů v Performance Max nesedí. Co z toho udělat v lednu.",
+  "date": "2026-12-28T06:44:45+01:00",
+  "updated": "2026-12-28T06:44:45+01:00",
+  "week": "53/2026",
+  "period": "21.–27. prosince 2026",
+  "tags": [
+    "google-ads",
+    "performance-max",
+    "e-commerce",
+    "meta",
+    "mereni",
+    "sklik"
+  ],
+  "keywords": [
+    "PPC zpráva",
+    "PPC novinky",
+    "reklamy v AI Mode",
+    "Merchant Center obrázky",
+    "Performance Max",
+    "výsledky PPC kampaní",
+    "PPC agentura"
+  ],
+  "status": "published",
+  "body": "<div class=\"bsum\"><h2 id=\"shrnuti\">Shrnutí týdne v 30 sekundách</h2><ul>\n<li><strong>Reklamy v AI odpovědích:</strong> podle Wall Street Journal Google testuje nové formáty přímo uvnitř AI odpovědí a nový způsob, jak připsat reklamě zásluhu i bez prokliku. Google to oficiálně nepotvrdil.</li>\n<li><strong>Merchant Center:</strong> od 31. ledna 2027 budou produktové obrázky menší než 500 × 500 px zamítnuté. Části účtů se 14. ledna zapne automatické zvětšování obrázků.</li>\n<li><strong>Limity rozpočtu podle kanálů:</strong> Google vysvětlil, proč Display v Performance Max a Demand Gen „přetahuje“ nastavený limit. Počítá se z denního rozpočtu, ne ze skutečné útraty.</li>\n<li><strong>Kvalita leadů:</strong> Google pilotuje hodnocení záměru leadů (vysoký, střední, nízký) a Meta u části účtů testuje pětistupňovou volbu mezi objemem a kvalitou leadů.</li>\n<li><strong>Měření a GDPR:</strong> německý Spolkový soudní dvůr rozhodl, že za cookies bez souhlasu může odpovídat i poskytovatel měřicího nástroje, nejen provozovatel webu.</li>\n<li><strong>Sklik:</strong> přes svátky bez nové funkce. Tip na leden: zkontrolovat přechod na Seznam Event Measurement a předávání souhlasu.</li>\n</ul></div>\n<p>Týden mezi Vánoci a Silvestrem bývá v reklamních systémech klidný a letos to platí také. Nových funkcí bylo málo, ale objevilo se několik věcí, které ovlivní výsledky PPC kampaní v lednu: termín pro produktové obrázky v Merchant Center, vysvětlení, jak doopravdy fungují limity rozpočtu podle kanálů, a další krok v tom, jak Google zkouší vydělávat na AI vyhledávání. Tato <strong>PPC zpráva</strong> je poslední v roce 2026 a jako vždy ji čtu očima specialisty, který kampaně denně spravuje. Na předchozí týden navazuje <a href=\"/blog/ppc-zprava-52-2026/\">PPC zpráva 52/2026</a> s termíny pro převod DSA na AI Max.</p>\n\n<h2 id=\"reklamy-v-ai-odpovedich\">Google zkouší nové reklamy přímo v AI odpovědích</h2>\n<p>Deník Wall Street Journal 21. prosince napsal, že Google testuje nové reklamní formáty v AI přehledech a AI Mode. Zkouší podle něj, kam reklamu v odpovědi umístit, různé textové podoby a produktové karusely. Důvodem má být, že lidé na reklamy u AI odpovědí klikají méně než u klasických výsledků. Podle podkladů, které deník viděl, Google připravuje také dva testy měření: jeden by reklamě připsal zásluhu, když ji člověk v AI odpovědi uvidí, neklikne a produkt koupí později, druhý má porovnat výkon reklam v AI vyhledávání a v klasickém vyhledávání.</p>\n<p>Je potřeba to brát jako zprávu z neveřejných zdrojů, ne jako oznámení. Google k ní nic oficiálně nevydal a není známý termín, cena ani seznam zemí. Na směr, o kterém jsme psali v <a href=\"/blog/ppc-zprava-51-2026/\">PPC zprávě 51/2026</a>, to ale dobře navazuje.</p>\n<p class=\"bimpact\"><strong>Co to znamená pro vás:</strong> v Česku se reklamy v AI odpovědích zatím nezobrazují, takže se v účtu nic nemění. Pokud ale Google začne počítat konverze „po zhlédnutí“ i ve vyhledávání, budou výsledky kampaní v Google Ads vypadat lépe než v e-shopu. Už teď je dobré mít nastavené srovnání konverzí z reklamních systémů s reálnými objednávkami, aby bylo s čím porovnávat.</p>\n\n<h2 id=\"merchant-center-obrazky\">Merchant Center: obrázky pod 500 × 500 px končí 31. ledna</h2>\n<p>Google na fóru Merchant Center 24. prosince zveřejnil podrobné otázky a odpovědi k novému požadavku na velikost obrázků. Od 31. ledna 2027 musí mít hlavní i doplňkové produktové obrázky aspoň 500 × 500 pixelů, a to ve všech kategoriích; doporučeno je 1500 × 1500 px a víc. Dotčené produkty už teď vidíte v sekci Produkty → Vyžaduje pozornost s upozorněním na příliš malý obrázek a seznam si můžete stáhnout.</p>\n<p>Účtům, které dostaly e-mail ze 14. prosince, Google 14. ledna zapne automatické zvětšování obrázků s nízkým rozlišením, pokud se z něj předem neodhlásí. Podle Google se nemá měnit vzhled produktu a obrázek, který nejde vylepšit bez ztráty kvality, zůstane původní. Odstraňování promo textů a vodoznaků zůstává vypnuté, dokud si ho nezapnete. Nastavení je v sekci Produkty a obchod → Produkty → Automatizace.</p>\n<p class=\"bimpact\"><strong>Co to znamená pro vás:</strong> zamítnuté produkty v Merchant Center znamenají méně zobrazení v nákupních kampaních i v Performance Max, a to v době lednových výprodejů. Stáhněte si seznam produktů s malými obrázky a opravte je ve feedu ještě v lednu – úprava se může projevit až za 24–72 hodin. Pokud automatické úpravy fotek nechcete (např. u značkového zboží s přísnými pravidly výrobce), odhlaste se před 14. lednem.</p>\n\n<h2 id=\"limity-kanalu\">Limity rozpočtu podle kanálů: proč čísla nesedí</h2>\n<p>Inzerenti si v posledních dnech stěžovali, že nové ovládání priorit a limitů rozpočtu podle kanálů nefunguje. Jeden z nich nastavil síti Display limit 1 % útraty, a přesto na ni šlo přes 27 % nákladů. Styčná osoba Google pro inzerenty Ginny Marvin to vysvětlila: limit se počítá z nastaveného denního rozpočtu a platí „na nejlepší snahu“, kdežto přehled výkonu kanálů ukazuje podíl na skutečné útratě. Kampaň s cílovou CPA nebo ROAS, která denní rozpočet nevyčerpá, tak může mít malý limit v korunách, ale velký podíl v procentech. Změna limitu se navíc projeví zhruba po dni.</p>\n<p class=\"bimpact\"><strong>Co to znamená pro vás:</strong> než začnete limit kanálů považovat za chybu, přepočítejte si ho: 1 % z denního rozpočtu krát počet dní, a porovnávejte jen období po změně nastavení. Pokud chcete Display v kampani opravdu omezit, sledujte náklady v korunách, ne podíl v procentech, a u kampaní, které rozpočet trvale nevyčerpávají, zvažte snížení denního rozpočtu.</p>\n\n<h2 id=\"kvalita-leadu\">Kvalita leadů: Google hodnotí záměr, Meta testuje posuvník</h2>\n<p>Google podle Search Engine Roundtable z 22. prosince pilotuje funkci Lead Intent Scores. Každý lead, který přijde přes Google Ads, má dostat hodnocení vysokého, středního nebo nízkého záměru podle signálů Google, aby obchodníci věděli, komu volat dřív, a spam šel stranou. Funkce je zatím v pilotním provozu a Google ji zmínil už na podzim, pro české účty nic neoznámil.</p>\n<p>Na Metě se podle Jona Loomera a webu Power Ads u části inzerentů objevila volba Lead Quality Preference u kampaní s okamžitými formuláři optimalizovaných na kvalifikované leady. Nabízí pět stupňů od maximálního objemu po maximální kvalitu. Meta ji zatím oficiálně neoznámila, jde tedy o omezený test.</p>\n<p class=\"bimpact\"><strong>Co to znamená pro vás:</strong> obě platformy směřují k tomu, aby se kampaně optimalizovaly na kvalitu poptávky, ne na počet vyplněných formulářů. Kdo spravuje kampaně pro služby nebo B2B, by měl v lednu propojit CRM s reklamními systémy a posílat zpět, které leady se změnily v zakázku. Bez těchto dat vám žádné AI hodnocení nepomůže a výsledky PPC kampaní budete dál posuzovat jen podle ceny za lead.</p>\n\n<h2 id=\"mereni-gdpr\">Měření a GDPR: za cookies může odpovídat i dodavatel nástroje</h2>\n<p>Německý Spolkový soudní dvůr (BGH) 17. prosince rozhodl ve sporu uživatele s analytickou firmou, jejíž cookies se mu uložily na webech třetích stran bez souhlasu. Soud řekl, že povinnost získat souhlas se týká i poskytovatelů nástrojů třetích stran, nejen provozovatelů webů. O odpovědnosti konkrétní firmy ale nerozhodl a vrátil věc nižšímu soudu: ten musí zjistit, jaký podíl na uložení cookies měla firma a jaký weby a zda mohla souhlas sama zajistit. Jde o německé právo a německý soud, ale pravidla pro cookies vycházejí ze společné evropské směrnice.</p>\n<p>Menší novinka z Google Analytics: asistent Ask Advisor v GA4 nově umí do odpovědí zapojit data o zájmu z Google Trends, takže snáz poznáte, jestli pokles návštěvnosti způsobil trh, nebo váš web.</p>\n<p class=\"bimpact\"><strong>Co to znamená pro vás:</strong> projděte si, zda se měřicí a reklamní kódy (Google, Meta, Sklik, heatmapy) skutečně spouštějí až po souhlasu, a zda máte správně nastavený Consent Mode v2. Odpovědnost se může přelévat mezi web a dodavatele nástroje, ale problém s měřením konverzí vždy dopadne na vaše data. Podrobnosti k nastavení najdete v článku o <a href=\"/blog/consent-mode-v2-mereni-konverzi/\">Consent Mode v2</a>.</p>\n\n<h2 id=\"sklik\">Sklik: přes svátky bez nové funkce</h2>\n<p>V Skliku se tento týden žádná nová funkce neobjevila a blog Seznamu se věnoval hlavně podvodným inzerátům na Sreality.cz. Pro inzerenty v Skliku je ale dobré mít na paměti probíhající přechod na Seznam Event Measurement (SEM). Podle nápovědy Skliku nahrazuje dosavadní konverzní i retargetingové kódy pro Sklik i Seznam Nákupy, souhlas umí převzít automaticky přes IAB TCF nebo Google Consent Mode a podporuje i měření ze serveru.</p>\n<p class=\"bimpact\"><strong>Co to znamená pro vás:</strong> pokud jste na SEM ještě nepřešli, naplánujte si to na leden, kdy je v kampaních klid. Sklik nabízí průvodce migrací a v sekci SEM – Event Management je Diagnostika měření, kde uvidíte, kolik událostí Sklik přijímá a kolik odmítá. Když tam vidíte odmítnuté události, přicházíte o konverze v reportech i o data pro automatické nabídky.</p>\n\n<div class=\"btip\"><strong>Tip z praxe na tento týden:</strong> první lednový týden si udělejte krátkou „technickou inventuru“ účtů: seznam produktů s malými obrázky v Merchant Center, přepočet limitů kanálů v Performance Max a Demand Gen, diagnostiku SEM v Skliku a srovnání konverzí v reklamních systémech s objednávkami nebo zakázkami za prosinec. Zabere to pár hodin a ušetří vám to týdny špatných rozhodnutí podle nepřesných dat. Pokud na to nemáte kapacitu, pomůže <a href=\"/ppc-kampane/\">správa PPC kampaní</a> od specialisty, který tyhle změny sleduje každý týden.</div>",
+  "faq": [
+    {
+      "q": "Jakou minimální velikost musí mít produktové obrázky v Google Merchant Center od roku 2027?",
+      "a": "Od 31. ledna 2027 musí mít hlavní i doplňkové produktové obrázky aspoň 500 × 500 pixelů ve všech kategoriích. Google doporučuje 1500 × 1500 px a víc. Produkty s menšími obrázky budou zamítnuté."
+    },
+    {
+      "q": "Proč Performance Max utrácí za Display víc, než je nastavený limit kanálu?",
+      "a": "Podle Google se limit kanálu počítá z nastaveného denního rozpočtu a platí na nejlepší snahu, zatímco přehled kanálů ukazuje podíl na skutečné útratě. Když kampaň rozpočet nevyčerpá, může malý limit v korunách tvořit velký podíl v procentech."
+    },
+    {
+      "q": "Zobrazují se reklamy v AI Mode a AI přehledech Google i v Česku?",
+      "a": "Zatím ne. Google rozšiřuje reklamy v AI odpovědích postupně do dalších zemí, Česko mezi nimi zatím není. Nové formáty, o kterých psal Wall Street Journal, jsou v testu a Google je oficiálně nepotvrdil."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Search Engine Roundtable: WSJ – Google Is Testing New Ad Formats In AI Search",
+      "url": "https://seroundtable.com/google-new-ad-formats-in-ai-search-42818.html"
+    },
+    {
+      "title": "PPC Land: Google's AI answers earn fewer ad clicks, now it wants credit for a glance",
+      "url": "https://ppc.land/googles-ai-answers-earn-fewer-ad-clicks-now-it-wants-credit-for-a-glance/"
+    },
+    {
+      "title": "SiliconANGLE: Google reportedly testing new advertising features in AI search results",
+      "url": "https://siliconangle.com/2026/12/22/google-reportedly-testing-new-advertising-features-in-ai-search-results/"
+    },
+    {
+      "title": "Search Engine Roundtable: Google Merchant Center Image Size Update & Automatic Image Update Guide",
+      "url": "https://www.seroundtable.com/google-merchant-center-image-update-faq-42838.html"
+    },
+    {
+      "title": "Google Merchant Center Help: Product data specification update 2026",
+      "url": "https://support.google.com/merchants/answer/16989427?hl=en"
+    },
+    {
+      "title": "Search Engine Journal: Google Merchant Center Image Fixes Turn On Jan. 14",
+      "url": "https://www.searchenginejournal.com/google-merchant-center-automatic-image-improvements/601677/"
+    },
+    {
+      "title": "Search Engine Roundtable: Google Ads Channel Prioritization & Budget Controls Not Working?",
+      "url": "https://www.seroundtable.com/google-ads-channel-prioritization-not-working-42810.html"
+    },
+    {
+      "title": "Search Engine Roundtable: Google Ads – Lead Intent Scores",
+      "url": "https://seroundtable.com/google-ads-lead-intent-scores-42819.html"
+    },
+    {
+      "title": "Jon Loomer Digital: Lead Quality Preference",
+      "url": "https://jonloomer.com/qvt/lead-quality-preference"
+    },
+    {
+      "title": "Power Ads: Meta lead quality preference with five levels for Instant Forms",
+      "url": "https://powerads.group/news/meta-lead-quality-preference-five-levels-instant-forms/"
+    },
+    {
+      "title": "beck-aktuell: BGH – Wer die Cookies liefert, kann auch haften",
+      "url": "https://www.beck-aktuell.de/heute-im-recht/rechtsprechung/bgh-cookie-haftung-drittanbieter-2026-12-17"
+    },
+    {
+      "title": "Search Engine Roundtable: Google Trends Now In Ask Advisor",
+      "url": "https://www.seroundtable.com/google-trends-now-in-ask-advisor-42814.html"
+    },
+    {
+      "title": "Blog Seznam.cz: Pozor na podvodné inzeráty na Sreality.cz",
+      "url": "https://blog.seznam.cz/2026/12/pozor-na-podvodne-inzeraty-na-sreality-cz-jak-nenaletet/"
+    },
+    {
+      "title": "Nápověda Sklik: Seznam Event Measurement (SEM)",
+      "url": "https://napoveda.sklik.cz/en/tracking-scripts/seznam-event-measurement-sem/"
+    },
+    {
+      "title": "Nápověda Sklik: Diagnostika měření SEM",
+      "url": "https://napoveda.sklik.cz/en/tracking-scripts/seznam-event-measurement-sem/getting-started/measurement-diagnostics/"
+    }
+  ]
+}
